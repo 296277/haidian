@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "7e8ec51629aec8ab71f8ba397dfc71b2597fbc322722d8d0d5d2f95320df0547"
+      "sha256": "49ed7a2377c3c4d034636dc34ea143f4e3628e898c737d8c433e96039d1df5cd"
     },
     {
       "path": "compliance_matrix.json",
@@ -300,7 +300,7 @@
       "role": "changelog",
       "required": true,
       "language": "neutral",
-      "sha256": "0eb298b43e861217f67e6af997abd3db08f4920d9c4db2d039330d16a048fe3a"
+      "sha256": "f78ff9c2c5c3e7fed2a1579e6e5f20fd9903556371006144e051c75f9cc79c1f"
     },
     {
       "path": "assets/figures/ai-governance-loop.png",
